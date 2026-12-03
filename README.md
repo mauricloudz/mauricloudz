@@ -14,13 +14,25 @@
 
 - 🧩 **Apps web y móviles** completas: frontend, backend, base de datos, notificaciones y despliegue.
 - 🚀 **Landing pages y tiendas online** rápidas, bien posicionadas y pensadas para convertir visitas en clientes.
-- 🤖 **Automatización de procesos** con scripts y agentes de IA que eliminan el trabajo repetitivo.
+- 🤖 **Automatización y flujos con agentes de IA** con scripts, herramientas open-source y guardrails que eliminan el trabajo repetitivo.
 
 ### ⭐ Proyectos destacados
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+**[Harness Grill](https://github.com/mauricloudz/harness-grill)** · [Sitio](https://mauricloudz.github.io/harness-grill/)<br/>
+<sub>🔥 Código abierto · Proyecto destacado</sub>
+
+Meta-skill portable que entrevista cualquier idea de software y genera un arnés agéntico agnóstico (SSOT + adaptadores, Senior Reviewer solo lectura y hooks determinísticos) para Antigravity, Claude Code y Codex.
+
+`npx skills add mauricloudz/harness-grill`
+
+<sub>Python · Bash · PowerShell · GitHub Actions · MIT</sub>
+
+</td>
+<td width="50%" valign="top">
 
 **EasyMMeeT**<br/>
 <sub>🔒 Producto comercial</sub>
@@ -30,7 +42,9 @@ Plataforma móvil para que la comunidad universitaria no se pierda ningún event
 <sub>Angular · Ionic · Firebase · 454 pruebas automatizadas</sub>
 
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **[Landing Remakes](https://github.com/mauricloudz/landing-remakes)**<br/>
 <sub>🟢 Código abierto</sub>
@@ -40,7 +54,7 @@ Dos landings que hice como estudiante, reconstruidas con Astro y Tailwind. En Li
 <sub>Astro · TypeScript · Tailwind CSS · GitHub Actions</sub>
 
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **Assetario**<br/>
 <sub>🚧 En construcción</sub>
@@ -65,6 +79,8 @@ Un mapa de los puntos de reciclaje cercanos, al estilo de las apps de transporte
 - **Agentes con contexto.** Cada proyecto tiene sus propios agentes y skills de IA que conocen su arquitectura y sus reglas.
 - **Calidad no negociable.** Pruebas automatizadas, CI/CD y revisión de seguridad en cada entrega.
 
+> Estandaricé este flujo en mi meta-skill open-source **[Harness Grill](https://github.com/mauricloudz/harness-grill)**, compatible con Google Antigravity, Claude Code y OpenAI Codex.
+
 ### 🧰 Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -77,6 +93,7 @@ Un mapa de los puntos de reciclaje cercanos, al estilo de las apps de transporte
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ### 📫 Contacto
 
