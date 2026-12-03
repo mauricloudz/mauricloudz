@@ -69,9 +69,11 @@ Inventario de activos TI con un agente que reporta el estado de cada equipo. Doc
 
 ### 🔭 Próximo proyecto
 
-**RedCycle** · <sub>🗺️ En diseño</sub>
+**IGNIS** · <sub>🔥 En desarrollo</sub>
 
-Un mapa de los puntos de reciclaje cercanos, al estilo de las apps de transporte: qué materiales recibe cada punto, sus horarios y cómo llegar.
+Plataforma de inteligencia geoespacial y alerta temprana de incendios forestales para infraestructura crítica y comunidad en Chile. Combina detección satelital (GOES-East y NASA FIRMS), pronósticos meteorológicos y simulación probabilística de propagación sobre modelos KITRAL.
+
+<sub>Python · FastAPI · PostGIS · React · MapLibre · OpenTofu</sub>
 
 ### 🤖 Cómo trabajo con IA
 
